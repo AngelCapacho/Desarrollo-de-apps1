@@ -17,14 +17,7 @@
     <script>
         function agregar(){
             var texto = document.getElementById("tarea").value;
-
-            if (texto =="") {
-                alert("Escribe una tarea");
-                return;
-            }
-
-            var li = document.createElement("li");
-            li.innerHTML = texto;
+            var li = document.createElement("li"); li.innerHTML = texto;
 
             document.getElementById("lista").appendChild(li);
             document.getElementById("tarea").value ="";
